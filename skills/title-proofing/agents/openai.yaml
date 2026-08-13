@@ -1,6 +1,6 @@
 interface:
   display_name: "title-校对"
-  short_description: "用 AI 语义分析、音频匹配与口语清洁加速字幕精校"
-  default_prompt: "使用 $title-proofing 检查剪映导出的字幕，找出高风险错词、漏词、数字、术语和断句问题，并生成可人工确认的修改清单。"
+  short_description: "从音频生成或校对字幕，完成语义精校与口语清洁"
+  default_prompt: "使用 $title-proofing 处理这段音频或视频：直接生成精校字幕，或以剪映字幕为初稿进行校对，并输出最终字幕与待确认疑点。"
 policy:
   allow_implicit_invocation: true
